@@ -1,0 +1,9 @@
+/.DS_Store
+/.metadata
+/.sonarlint
+/Unit-Testing
+/demo
+/demo-application
+/dynamic-scheduler-springboot
+/spring-boot-multi-tenancy
+/spring-debezium-kafka-mysql-redis-cacheable
